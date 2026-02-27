@@ -1,0 +1,143 @@
+div {
+  display: block;
+  height: 200px;
+}
+
+h1 {
+  margin-left: 225px;
+  font-size: 50px;
+  margin-bottom: 5px
+}
+
+h2 {
+  margin-left: 225px;
+  margin-bottom: 70px;
+}
+
+.links {
+  font-size: 25px;
+
+}
+
+body {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: "Shantell Sans", cursive;
+  background-image: url(background.jpg);
+}
+
+h3 {
+  font-size: 50px;
+}
+
+h4 {
+  font-size: 35px;
+  margin-top: -40px;
+}
+
+h5 {
+  font-size: 35px;
+}
+
+footer {
+  background-color:rgb(245, 245, 220);
+  height: auto;
+  margin-top: 25px;
+  padding: 20px;
+  display: flex;
+  background: rgba(245, 245, 220, 0.6);
+  border-radius: 15px;
+}
+
+main {
+  height: 500px;
+  background-color:beige;
+  display: block;
+  background: rgba(245, 245, 220, 0.6);
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+header {
+  display: flex;
+  padding: 40px;
+  background: rgba(245, 245, 220, 0.6);
+  border-radius: 15px;
+}
+
+p {
+  margin-top: 20px;
+}
+.h21 {
+  margin-left: 0px;
+  margin-bottom: 0px;
+}
+
+.menuspawn {
+  float: right;
+  margin-top: 10%;
+}
+.basics-main {
+  display: flex;
+  height: auto
+}
+
+.foot {
+  display: block;
+}
+
+.galerye {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: "Shantell Sans", cursive;
+  background-image: url(forgalery.jpg);
+}
+.addonsss {
+  height: auto;
+  width: 50%;
+  float: left;
+}
+.addonssss {
+  height: 570px;
+  width: auto;
+  margin-top: 20px;
+}
+.addonsss-image {
+  height: auto;
+  width: 30%;
+  float: right;
+}
+
+.ffooters {
+  display: flex;
+}
+.footers {
+  display: block;
+}
+
+.footer-image {
+  height: auto;
+  width: 30%;
+  float: right;
+}
+.back{
+  font-size: 35px;
+  margin-top: 0px;
+}
+
+.galery-images {
+  margin-left: 25px;
+  margin-bottom: 25px;
+}
+
+.galery-main {
+   padding-top: 1%;
+   height: 700px;
+}
+
+
+
+
+  
